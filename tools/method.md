@@ -1,0 +1,7 @@
+The research often begins with the gap between detecting an effect and identifying its cause. A swimmer may feel a disturbance in the water or see a pattern of waves on the surface. How much of a passing vessel’s motion can be inferred from either observation? The problem can be made precise by asking which trajectories would be indistinguishable at the resolution available to the swimmer.
+
+A second question concerns who can use the information. An observer may infer the direction of illumination from the shadow cast by an object of known shape and position. The same shadow could fall on a wall or on an array of light sensors. What the pattern reveals to the observer and what the receiving surface can register are distinct questions.
+
+When a mechanism remains unexplained, the inquiry turns to what the current model takes for granted. A model that assigns a record to each encounter can establish what the record determines. To explain how the record forms, a further model must show how different encounters leave the receiver in distinguishable states. What served as an input to the first model becomes a result to be derived in the second.
+
+Logical analysis identifies the conditions a proposed mechanism requires. Implementing the rules in a computational model makes it possible to vary those conditions and search for counterexamples. The next step is to formulate precise conjectures and establish how far the results of individual calculations generalise. Selected proofs are formalised in Lean.

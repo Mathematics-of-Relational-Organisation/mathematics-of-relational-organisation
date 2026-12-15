@@ -1,0 +1,65 @@
+{
+  "I": {
+    "local": 31,
+    "loaded": 31,
+    "declarations": 640,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "verification_sha256": "fab225f221d1a2afb81d1d5dee2d199f4ad8b4b4abaec61304f8c8bf803306fa"
+  },
+  "II": {
+    "local": 216,
+    "loaded": 216,
+    "declarations": 10432,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "verification_sha256": "0f37fbba740eed7c6a49d00feddcbf5f74c80e4b527f95aae79a8687122e6d83"
+  },
+  "III": {
+    "local": 34,
+    "loaded": 281,
+    "declarations": 11930,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "verification_sha256": "4c34b158d0b2796d71eea4da8e316a6e2feb77036bb9dcda070ed1327e1060f0"
+  },
+  "IV": {
+    "local": 7,
+    "loaded": 288,
+    "declarations": 12080,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "verification_sha256": "400cd31b0d46e9b46af66ac8a1b7a896faa635d6ff0ba97930f94fc80b46f5b5"
+  },
+  "V": {
+    "local": 9,
+    "loaded": 297,
+    "declarations": 12385,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "verification_sha256": "1472f5e9fe0997e3b1cef83e067ad82f558d6d797cf00969e5b109f90da1b81b"
+  },
+  "VI": {
+    "local": 48,
+    "loaded": 336,
+    "declarations": 13467,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "verification_sha256": "778d3dd563003ac0971c32b42c806b77fad3238a5ae1d64f69926c73c0f08d61"
+  },
+  "VII": {
+    "local": 4,
+    "loaded": 301,
+    "declarations": 12538,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "verification_sha256": "17640fbd18142ab8f9b41957c2eb2711f27871c8fa8be3307716451bf0bbd722"
+  },
+  "VIII": {
+    "local": 1,
+    "loaded": 302,
+    "declarations": 12564,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "verification_sha256": "01cee8735ee791d6ac2e4d4949f58938e0af1953c5e39954d15effe595ddfee8"
+  },
+  "combined": {
+    "local": 350,
+    "loaded": 350,
+    "declarations": 13951,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "verification_sha256": "7f97f0addc7dfa96b937c714524bbe0337e0d58b3b5ecd9ea7cb1918749ae631"
+  }
+}

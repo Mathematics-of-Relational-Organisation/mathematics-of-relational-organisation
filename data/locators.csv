@@ -1,0 +1,418 @@
+book,number,kind,title,page,section
+I,2.1,Theorem,A single kind of encounter,4,2. Distinctions made by relations / 2.1. Continuation and composition
+I,2.2,Theorem,Roles from joins,5,2. Distinctions made by relations / 2.1. Continuation and composition
+I,2.3,Theorem,Recovery and renewal,6,2. Distinctions made by relations / 2.2. A present answer and a continuing record
+I,2.4,Corollary,When the route can be forgotten,6,2. Distinctions made by relations / 2.2. A present answer and a continuing record
+I,2.5,Theorem,All common questions,7,2. Distinctions made by relations / 2.3. Which questions survive an unreported choice?
+I,2.6,Proposition,What can be run backwards,7,2. Distinctions made by relations / 2.3. Which questions survive an unreported choice?
+I,2.7,Theorem,Agreement in both directions,8,2. Distinctions made by relations / 2.3. Which questions survive an unreported choice?
+I,2.8,Proposition,Whose information identifies the division,8,2. Distinctions made by relations / 2.4. A division and its local evidence
+I,3.1,Theorem,Classification of the response,10,3. A response with no preferred form
+I,3.2,Proposition,Comparison by two encounters,10,3. A response with no preferred form
+I,4.1,Proposition,Historical meaning,11,4. What counts as a return
+I,4.2,Theorem,Exact certificate,12,4. What counts as a return / 4.1. A local equation for an unbounded past
+I,4.3,Example,Why finiteness matters,13,4. What counts as a return / 4.1. A local equation for an unbounded past
+I,5.1,Lemma,Stopping bound,13,5. Ordered tests for hidden switching
+I,5.2,Theorem,Ordered switching criterion,14,5. Ordered tests for hidden switching
+I,5.3,Corollary,Every horizon and a restricted reader,15,5. Ordered tests for hidden switching
+I,5.4,Lemma,Free comparisons and the last sign,16,5. Ordered tests for hidden switching / 5.1. The least linear information for a return
+I,5.5,Theorem,Least linear information,16,5. Ordered tests for hidden switching / 5.1. The least linear information for a return
+I,6.1,Theorem,Necessary and sufficient exchange,18,6. When reliability forces an exchange
+I,6.2,Example,Reliable comparison without additivity,19,6. When reliability forces an exchange
+I,6.3,Theorem,Least sufficient roles,20,6. When reliability forces an exchange / 6.1. The least group of roles
+I,6.4,Theorem,Six autonomous triple laws,20,6. When reliability forces an exchange / 6.2. What a sufficient triple forces
+I,6.5,Proposition,What the receiver record misses,21,6. When reliability forces an exchange / 6.2. What a sufficient triple forces
+I,6.6,Corollary,Two additional participation tests,21,6. When reliability forces an exchange / 6.2. What a sufficient triple forces
+I,6.7,Corollary,Renewal of the comparison,22,6. When reliability forces an exchange / 6.3. What the next silence tells us
+I,7.1,Proposition,Two reductions,23,7. Order selection without a return label
+I,7.2,Theorem,Selection within the catalogue,24,7. Order selection without a return label
+I,7.3,Proposition,Least counts and larger alternatives,24,7. Order selection without a return label / 7.1. Which circulation was supplied?
+I,7.4,Proposition,A participant can reset,25,7. Order selection without a return label / 7.2. Renewal on a restricted set
+I,8.1,Proposition,Identical directed counts,26,8. What one step can hide
+I,8.2,Theorem,Four outcomes at one present,26,8. What one step can hide
+I,8.3,Proposition,Two costs of reading a return,28,8. What one step can hide / 8.1. The cost of the same answer
+I,8.4,Corollary,Prediction of every held form forces recall,29,8. What one step can hide / 8.2. Agreement at every horizon
+I,A.1,Proposition,Freedom of added data,31,Appendix A. What existence alone supplies
+I,A.2,Proposition,Persistence and identity,31,Appendix A. What existence alone supplies
+I,A.3,Proposition,Two limits of presence,31,Appendix A. What existence alone supplies
+II,2.1,Definition,"Tests, families and cells",10,"2. Tests, local reference states and cost / 2.1 From binary tests to matrix blocks"
+II,2.2,Theorem,"Matrix blocks, commutants and cells",11,"2. Tests, local reference states and cost / 2.1 From binary tests to matrix blocks"
+II,2.3,Definition,"Own trace, own blank, own density, and own cost",12,"2. Tests, local reference states and cost / 2.2 Own trace, density and cost"
+II,2.4,Remark,Multi-block normalisation convention,13,"2. Tests, local reference states and cost / 2.2 Own trace, density and cost"
+II,2.5,Proposition,"Existence, support, extrema, and covariance of local reference states",13,"2. Tests, local reference states and cost / 2.2 Own trace, density and cost"
+II,2.6,Theorem,Uniqueness of local reference cost from splitting,14,"2. Tests, local reference states and cost / 2.3 What fixes the scale of cost?"
+II,2.7,Remark,Why binary continuity matters,17,"2. Tests, local reference states and cost / 2.3 What fixes the scale of cost?"
+II,3.1,Definition,"Structured interfaces, Bratteli inclusion graph, rooms, and renderings",17,"3. Coarse-graining, rooms and interfaces / 3.1 How an inclusion changes the trace"
+II,3.2,Proposition,"Rooms, trace conversion, and rendering identity",18,"3. Coarse-graining, rooms and interfaces / 3.1 How an inclusion changes the trace"
+II,3.3,Theorem,Interface cost decomposition and least-cost rendering,19,"3. Coarse-graining, rooms and interfaces / 3.2 Least cost and successive restrictions"
+II,3.4,Theorem,Three-level nested interface chain rule,20,"3. Coarse-graining, rooms and interfaces / 3.2 Least cost and successive restrictions"
+II,3.5,Example,A failure of additivity,21,"3. Coarse-graining, rooms and interfaces / 3.2 Least cost and successive restrictions"
+II,3.6,Theorem,Bratteli criterion for unitary interface-cost monotonicity,21,"3. Coarse-graining, rooms and interfaces / 3.3 When can a unitary raise interface cost?"
+II,3.7,Example,Room differences within and between components,22,"3. Coarse-graining, rooms and interfaces / 3.3 When can a unitary raise interface cost?"
+II,3.8,Proposition,Multi-term interface accounting and distinguishability bound,23,"3. Coarse-graining, rooms and interfaces / 3.4 Several families and a bound on distinguishability"
+II,4.1,Definition,"Slices, attention, far, nearness degree, and registration table",25,4. Joint readings and pairwise maps / 4.1 Which tests preserve the joint readings?
+II,4.2,Proposition,"Attention minimality, far factorisation, and screen monotonicity",25,4. Joint readings and pairwise maps / 4.1 Which tests preserve the joint readings?
+II,4.3,Corollary,Least pair of interfaces preserving the joint readings,27,4. Joint readings and pairwise maps / 4.1 Which tests preserve the joint readings?
+II,4.4,Example,"Finite discontinuity of $\nu$, $m$, and $J$ at spectral collision",28,4. Joint readings and pairwise maps / 4.1 Which tests preserve the joint readings?
+II,4.5,Definition,"Canonical pairwise transition maps, KMS inner product, round-trip correlation, and pulled blank",28,4. Joint readings and pairwise maps / 4.2 From a joint reading to a round trip
+II,4.6,Theorem,Structure of the pairwise transition maps and round-trip operator,29,4. Joint readings and pairwise maps / 4.2 From a joint reading to a round trip
+II,4.7,Corollary,Faithful-trace invariance of normalised KMS comparison,31,4. Joint readings and pairwise maps / 4.2 From a joint reading to a round trip
+II,4.8,Theorem,"KMS contraction, multi-block operator monotonicity, and round-trip correlation",32,4. Joint readings and pairwise maps / 4.3 Enlarging the receiving algebra
+II,4.9,Theorem,Pulled reference state and multi-block data-processing bound,35,4. Joint readings and pairwise maps / 4.4 Pulling back a uniform reference
+II,4.10,Example,Two sharp failure boundaries for $D_S(h_S \Vert \sigma_{S|U})$,36,4. Joint readings and pairwise maps / 4.4 Pulling back a uniform reference
+II,5.1,Definition,"State displacement, held-behind refinement, and BKM curvature",36,"5. Displacement, curvature and classical probabilities / 5.1 What changes when a state moves?"
+II,5.2,Theorem,"Exact Pythagorean, slope-pairing, and second-order BKM splits",37,"5. Displacement, curvature and classical probabilities / 5.1 What changes when a state moves?"
+II,5.3,Theorem,The calculus on finite probability spaces,39,"5. Displacement, curvature and classical probabilities / 5.2 The commutative case"
+II,6.1,Definition,"Cost slope, intrinsic flow, flow activity, record, boundary, and receiving side",42,"6. Intrinsic flows, records and conditional histories / 6.1 From a cost derivative to a flow"
+II,6.2,Theorem,The cost differential and its representatives,43,"6. Intrinsic flows, records and conditional histories / 6.1 From a cost derivative to a flow"
+II,6.3,Theorem,The boundary fixed by the density stabiliser,43,"6. Intrinsic flows, records and conditional histories / 6.1 From a cost derivative to a flow"
+II,6.4,Theorem,Why the logarithm appears on matrix factors,44,"6. Intrinsic flows, records and conditional histories / 6.1 From a cost derivative to a flow"
+II,6.5,Theorem,A single family generates a global flow,45,"6. Intrinsic flows, records and conditional histories / 6.1 From a cost derivative to a flow / A specified rule and its trajectory"
+II,6.6,Corollary,Finite-word confluence for commuting or nested families,47,"6. Intrinsic flows, records and conditional histories / 6.1 From a cost derivative to a flow / A specified rule and its trajectory"
+II,6.7,Theorem,"Activity, fixed readings and recurrence",48,"6. Intrinsic flows, records and conditional histories / 6.2 Activity, records and recurrence"
+II,6.8,Remark,When a positive level and the kernel have the same slope,50,"6. Intrinsic flows, records and conditional histories / 6.2 Activity, records and recurrence"
+II,6.9,Proposition,Restriction along finite sequences of native acts,50,"6. Intrinsic flows, records and conditional histories / 6.2 Activity, records and recurrence"
+II,6.10,Corollary,Binary activity uses the actual state weights,50,"6. Intrinsic flows, records and conditional histories / 6.2 Activity, records and recurrence"
+II,6.11,Theorem,Extension closure and the receiving side,51,"6. Intrinsic flows, records and conditional histories / 6.3 Purity, duality and registration"
+II,6.12,Definition,Fixed-interface registration and operational reading,53,"6. Intrinsic flows, records and conditional histories / 6.3 Purity, duality and registration"
+II,6.13,Proposition,"Binary interface test, boundary test, and independence of flow activity",53,"6. Intrinsic flows, records and conditional histories / 6.3 Purity, duality and registration"
+II,6.14,Corollary,Algebraic conditions for a native act to register,54,"6. Intrinsic flows, records and conditional histories / 6.3 Purity, duality and registration"
+II,6.15,Theorem,Evolution of a conditional state,54,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration"
+II,6.16,Proposition,Scale and orientation of the parameter,55,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration"
+II,6.17,Theorem,Initial access and access throughout a history,56,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration / Keeping the same tests available"
+II,6.18,Proposition,A fixed boundary can distinguish two spectral events,57,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration / Keeping the same tests available"
+II,6.19,Definition,A finite counter,57,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration / From a periodic motion to a readable counter"
+II,6.20,Theorem,Exact counters and their period,57,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration / From a periodic motion to a readable counter"
+II,6.21,Proposition,Approximate counters,58,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration / From a periodic motion to a readable counter"
+II,6.22,Proposition,Registration of the listed values,58,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration / From a periodic motion to a readable counter"
+II,6.23,Proposition,A receiver report can occur outside the list,59,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration / From a periodic motion to a readable counter"
+II,6.24,Corollary,Conditional registration and the size of a counter,59,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration / How many weights are needed?"
+II,6.25,Proposition,Two sharp probability bounds,62,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration / How many weights are needed?"
+II,6.26,Example,Conditional histories do not factor through boundary renderings,64,"6. Intrinsic flows, records and conditional histories / 6.4 Conditioning, counting and registration / How many weights are needed?"
+II,6.27,Proposition,Positive support and conditional identification,64,"6. Intrinsic flows, records and conditional histories / 6.5 Which conditional predictions does a record fix?"
+II,6.28,Proposition,Sharp support-relative conditional comparison,67,"6. Intrinsic flows, records and conditional histories / 6.5 Which conditional predictions does a record fix?"
+II,6.29,Proposition,Decoding capacity of the complete retained algebra,68,"6. Intrinsic flows, records and conditional histories / 6.5 Which conditional predictions does a record fix?"
+II,7.1,Definition,"Cuts, clasp, cost exchange, overlap remainder, inward holding, and exchange distinctions",69,"7. Composition, exchange and exclusion / 7.1 Combining families and their flows"
+II,7.2,Theorem,The cost of combining commuting families,69,"7. Composition, exchange and exclusion / 7.1 Combining families and their flows"
+II,7.3,Theorem,The rate of cost exchange,71,"7. Composition, exchange and exclusion / 7.1 Combining families and their flows / Exchange rates and joint evolution"
+II,7.4,Theorem,Local joint flow and ordered sweeps,72,"7. Composition, exchange and exclusion / 7.1 Combining families and their flows / Exchange rates and joint evolution"
+II,7.5,Theorem,Conditional cost on a cut,73,"7. Composition, exchange and exclusion / 7.1 Combining families and their flows / A moving conditional state"
+II,7.6,Theorem,Stability of a separated group of levels,73,"7. Composition, exchange and exclusion / 7.1 Combining families and their flows / A moving conditional state"
+II,7.7,Theorem,Overlapping clusters and the modular commutator,74,"7. Composition, exchange and exclusion / 7.1 Combining families and their flows / Two clusters with a common constituent"
+II,7.8,Theorem,Rotation at fixed cost,75,"7. Composition, exchange and exclusion / 7.2 When does the cost stay fixed?"
+II,7.9,Example,Rotation at constant positive cost,75,"7. Composition, exchange and exclusion / 7.2 When does the cost stay fixed?"
+II,7.10,Theorem,Inward holding and the available capacity,76,"7. Composition, exchange and exclusion / 7.3 Inward holding and recovery"
+II,7.11,Theorem,Shared information and repeated registration,77,"7. Composition, exchange and exclusion / 7.3 Inward holding and recovery"
+II,7.12,Theorem,Bypass and recovery of observables,77,"7. Composition, exchange and exclusion / 7.3 Inward holding and recovery"
+II,7.13,Theorem,Coincidence and the sharp information bound,78,"7. Composition, exchange and exclusion / 7.4 Exchange, exclusion and matching"
+II,7.14,Theorem,Occupation bounds and the complete fold,80,"7. Composition, exchange and exclusion / 7.4 Exchange, exclusion and matching / Several factors"
+II,7.15,Theorem,When invariance forces a complete fold,80,"7. Composition, exchange and exclusion / 7.4 Exchange, exclusion and matching / Several factors"
+II,7.16,Theorem,Copying two pure inputs,81,"7. Composition, exchange and exclusion / 7.4 Exchange, exclusion and matching / What depends on the matching?"
+II,7.17,Theorem,Parity of the marginal spectrum,81,"7. Composition, exchange and exclusion / 7.4 Exchange, exclusion and matching / What depends on the matching?"
+II,7.18,Theorem,Exclusion along a conditional history,81,"7. Composition, exchange and exclusion / 7.4 Exchange, exclusion and matching / What depends on the matching?"
+II,8.1,Theorem,"State-fixing covariant generators, invariant families, and weighted means",82,8. Limits of selection by symmetry / 8.1 Generators and invariant families
+II,8.2,Theorem,No covariant cut from the state and one algebra,83,8. Limits of selection by symmetry / 8.2 Can symmetry select a tensor cut?
+II,8.3,Example,Cut non-uniqueness even for a complete fold with fixed exchange,84,8. Limits of selection by symmetry / 8.2 Can symmetry select a tensor cut?
+II,8.4,Proposition,Growing periods at a fixed tick,86,8. Limits of selection by symmetry / 8.4 What an application must supply
+III,1.1,Theorem,Recovery and renewal,5,1. Foundations and standing results / 1.1 Which questions does a record answer?
+III,1.2,Definition,Finite configuration and local reference,5,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+III,1.3,Theorem,"Cost, bounds and covariance",6,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+III,1.4,Lemma,Positive support calculus,6,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+III,1.5,Lemma,Three-state logarithmic pairing,6,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+III,1.6,Proposition,Cost differential and Hessian,6,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+III,1.7,Proposition,Distinguishability bounds cost change,7,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+III,1.8,Lemma,Trace discrimination and entropy bound,7,"1. Foundations and standing results / 1.2 Finite stages, restrictions and cost"
+III,1.9,Definition,Rooms and retention,7,1. Foundations and standing results / 1.3 Which trace does an interface use?
+III,1.10,Theorem,Lift and interface decomposition,7,1. Foundations and standing results / 1.3 Which trace does an interface use?
+III,1.11,Theorem,Nested balance and room criteria,7,1. Foundations and standing results / 1.3 Which trace does an interface use?
+III,1.12,Proposition,One trace along a tower,8,1. Foundations and standing results / 1.3 Which trace does an interface use?
+III,1.13,Definition,Density boundary,8,1. Foundations and standing results / 1.4 Registration and supported comparison
+III,1.14,Proposition,Registration and self-invariance,8,1. Foundations and standing results / 1.4 Registration and supported comparison
+III,1.15,Definition,Slices and attention,8,1. Foundations and standing results / 1.4 Registration and supported comparison
+III,1.16,Theorem,Attention and retained correlation,8,1. Foundations and standing results / 1.4 Registration and supported comparison
+III,1.17,Theorem,Least mutually sufficient interfaces,9,1. Foundations and standing results / 1.4 Registration and supported comparison
+III,1.18,Definition,Supported comparison,9,1. Foundations and standing results / 1.4 Registration and supported comparison
+III,1.19,Theorem,Comparison maps and their round trip,9,1. Foundations and standing results / 1.4 Registration and supported comparison
+III,1.20,Theorem,Correlation order and pulled reference,10,1. Foundations and standing results / 1.4 Registration and supported comparison
+III,1.21,Theorem,General commuting-family account,10,1. Foundations and standing results / 1.5 Correlation on a specified cut
+III,1.22,Definition,Tensor cut,10,1. Foundations and standing results / 1.5 Correlation on a specified cut
+III,1.23,Theorem,Universal preservation on a cut,10,1. Foundations and standing results / 1.5 Correlation on a specified cut
+III,1.24,Definition,Native action and exchange rate,10,1. Foundations and standing results / 1.6 One specified act
+III,1.25,Proposition,Differential and single-family flow,11,1. Foundations and standing results / 1.6 One specified act
+III,1.26,Lemma,Binary action,11,1. Foundations and standing results / 1.6 One specified act
+III,1.27,Theorem,Activity and recurrence,11,1. Foundations and standing results / 1.6 One specified act
+III,1.28,Theorem,Generator characterisation,11,1. Foundations and standing results / 1.6 One specified act
+III,1.29,Proposition,Scale and conjugation,11,1. Foundations and standing results / 1.6 One specified act
+III,2.1,Theorem,Cost exchange and the local equation,12,2. From one act to a global flow / 2.1 When each act changes the others
+III,2.2,Theorem,Global continuation through changes of marginal rank,13,2. From one act to a global flow / 2.2 Continuation through changes of rank
+III,2.2a,Example,A participating family gains an occupied level,15,2. From one act to a global flow / 2.2 Continuation through changes of rank
+III,2.3,Proposition,Stability without a common support,15,2. From one act to a global flow / 2.3 Stability without a spectral lower bound
+III,2.4,Proposition,Native spectral comb,17,2. From one act to a global flow / 2.4 Which readings can move?
+III,2.5,Remark,Finite invariant subalgebras,17,2. From one act to a global flow / 2.4 Which readings can move?
+III,3.1,Theorem,Least-cost completion and Legendre potential,18,3. What a cost can tell us about motion / 3.1 Completing a set of expectations
+III,3.2,Proposition,Covariance of the cost slope,19,3. What a cost can tell us about motion / 3.1 Completing a set of expectations
+III,3.3,Proposition,Conditioning on one fibre,19,3. What a cost can tell us about motion / 3.2 Conditioning at the boundary
+III,3.4,Proposition,Conditioning on all fibres,20,3. What a cost can tell us about motion / 3.2 Conditioning at the boundary
+III,3.5,Theorem,Work and displacement,20,"3. What a cost can tell us about motion / 3.3 Cost change, rotation and stationarity"
+III,3.6,Proposition,Density balance and cost-null motion,20,"3. What a cost can tell us about motion / 3.3 Cost change, rotation and stationarity"
+III,3.7,Proposition,A scalar budget does not determine motion,21,"3. What a cost can tell us about motion / 3.3 Cost change, rotation and stationarity"
+III,3.8,Proposition,Correlation across resolutions,22,3. What a cost can tell us about motion / 3.4 Changing the resolution of a cut
+III,3.9,Proposition,Complete correlation budget,22,3. What a cost can tell us about motion / 3.4 Changing the resolution of a cut
+III,3.10,Proposition,Padding and boundary ledgers,22,3. What a cost can tell us about motion / 3.4 Changing the resolution of a cut
+III,3.11,Theorem,Overlapping correlation account,23,3. What a cost can tell us about motion / 3.5 Overlapping groups
+III,4.1,Theorem,Covariant generators from the state alone,24,4. Identifying an interaction / 4.1 Can the state supply a cut?
+III,4.2,Corollary,Spectrally weighted Haar means,24,4. Identifying an interaction / 4.1 Can the state supply a cut?
+III,4.3,Theorem,No fully covariant tensor cut,24,4. Identifying an interaction / 4.1 Can the state supply a cut?
+III,4.4,Theorem,Relational selection criterion,24,4. Identifying an interaction / 4.2 What relational data can select
+III,4.5,Theorem,The algebra retained by a conditional history,25,4. Identifying an interaction / 4.2 What relational data can select
+III,4.6,Proposition,A boundary selected by discrimination,26,4. Identifying an interaction / 4.2 What relational data can select
+III,4.7,Theorem,Finest primitive-compatible cut,27,4. Identifying an interaction / 4.3 A tensor cut reconstructed from primitive tests
+III,4.8,Definition,Normalised exchange,28,4. Identifying an interaction / 4.4 A matched pair
+III,4.9,Proposition,Partial-swap account,29,4. Identifying an interaction / 4.5 Exchange of two states
+III,4.10,Theorem,Identification of pair exchange on a specified cut,29,4. Identifying an interaction / 4.6 What would identify an exchange law?
+III,4.11,Proposition,Finite test with unknown matching,31,4. Identifying an interaction / 4.6 What would identify an exchange law?
+III,4.12,Proposition,A finite-extent test of pair orientation,33,4. Identifying an interaction / 4.7 A persistent pair and a changing response
+III,4.12a,Proposition,Independent blank extensions,34,4. Identifying an interaction / 4.8 What persists when the description changes?
+III,4.12b,Construction,A correlated extension with a persistent leading pair,35,4. Identifying an interaction / 4.8 What persists when the description changes?
+III,4.12c,Proposition,Change of the dominant pair,36,4. Identifying an interaction / 4.8 What persists when the description changes?
+III,4.12d,Proposition,Isolation of product instants,36,4. Identifying an interaction / 4.8 What persists when the description changes?
+III,4.13,Theorem,Reciprocal native encounters with equal scalar accounts,37,4. Identifying an interaction / 4.9 Equal costs and different readings
+III,4.14,Example,Equal cost histories at the same extent,39,4. Identifying an interaction / 4.9 Equal costs and different readings
+III,5.1,Theorem,Native midpoint interpolation,40,5. Reachability and sharp extent / 5.1 A single act between two rays
+III,5.2,Theorem,Full native-orbit reachability,41,5. Reachability and sharp extent / 5.2 Reaching the entire unitary orbit
+III,5.3,Theorem,Complete invariants and fixed readings,43,5. Reachability and sharp extent / 5.3 Invariants and reading ranges
+III,5.4,Theorem,Sharp native reading range,43,5. Reachability and sharp extent / 5.3 Invariants and reading ranges
+III,5.5,Lemma,Flat-tail maximal-abelian realisation,45,5. Reachability and sharp extent / 5.4 One distinguished weight in an abelian family
+III,5.6,Theorem,Maximum native activity and its complete directions,46,5. Reachability and sharp extent / 5.5 Maximum native speed and its directions
+III,5.7,Theorem,Native extent infimum and finite-word nonattainment,49,5. Reachability and sharp extent / 5.6 Why no finite word minimises extent
+III,5.8,Theorem,Complete fixed-cost one-act range on a two-level stage,51,5. Reachability and sharp extent / 5.7 Reading ranges at fixed cost and extent
+III,6.1,Theorem,Non-entailment of a designated next reading,55,6. What the available actions determine / 6.1 Available acts and the next reading
+III,6.2,Theorem,Binary activation and its exceptional case,59,6. What the available actions determine / 6.2 Accessible binary activation
+III,6.3,Theorem,Constructive activation and paired successors,60,6. What the available actions determine / 6.2 Accessible binary activation
+III,6.4,Theorem,Departure from an occupied ready subspace,61,6. What the available actions determine / 6.3 Readiness and the recording contract
+III,6.5,Proposition,Correct labels and input overlap,61,6. What the available actions determine / 6.3 Readiness and the recording contract
+III,6.6,Proposition,State-and-cut selection obstruction,62,6. What the available actions determine / 6.4 Covariance and an independently ready apparatus
+III,6.7,Theorem,Confluence of commuting or nested native families,63,6. What the available actions determine / 6.5 When the order of acts is immaterial
+III,6.8,Proposition,Exact simultaneous local solution,66,6. What the available actions determine / 6.6 Simultaneous local native directions
+III,6.9,Construction,Equal scalar accounts and different joint laws,66,6. What the available actions determine / 6.6 Simultaneous local native directions
+III,6.10,Theorem,Maximal common Heisenberg algebra,68,6. What the available actions determine / 6.7 Common operator laws and fixed-input readings
+III,6.11,Proposition,Dependency and normalisation,71,6. What the available actions determine / 6.8 What a construction determines
+IV,1.1,Theorem,Native state weights,5,"1. Records, tests and reconstruction / 1.1 From a test to a record"
+IV,1.2,Theorem,Identification through a boundary,6,"1. Records, tests and reconstruction / 1.1 From a test to a record"
+IV,1.3,Proposition,Finite measurement account,6,"1. Records, tests and reconstruction / 1.1 From a test to a record"
+IV,1.4,Proposition,Pinching privacy,7,"1. Records, tests and reconstruction / 1.1 From a test to a record"
+IV,1.5,Theorem,Prediction equivalence and least cost,8,"1. Records, tests and reconstruction / 1.2 Which states give the same predictions?"
+IV,1.6,Theorem,Attention and response factoring,9,"1. Records, tests and reconstruction / 1.3 Attention, pooled readings and the choice of a test"
+IV,1.7,Proposition,Attention across a schedule,10,"1. Records, tests and reconstruction / 1.3 Attention, pooled readings and the choice of a test"
+IV,1.8,Proposition,Identical-port obstruction,10,"1. Records, tests and reconstruction / 1.3 Attention, pooled readings and the choice of a test"
+IV,1.9,Theorem,Identification of a continuation,11,"1. Records, tests and reconstruction / 1.4 Identifying a continuation across realisations"
+IV,1.10,Theorem,Exact prediction error,13,"1. Records, tests and reconstruction / 1.5 Sharp errors for exact and noisy readings"
+IV,1.11,Theorem,Residual-cost and noisy-record certificates,14,"1. Records, tests and reconstruction / 1.5 Sharp errors for exact and noisy readings"
+IV,1.12,Proposition,Box uncertainty,16,"1. Records, tests and reconstruction / 1.5 Sharp errors for exact and noisy readings"
+IV,1.13,Proposition,Compatibility of calibrations,16,"1. Records, tests and reconstruction / 1.6 Common calibrations and the geometry of a record"
+IV,1.14,Theorem,Protocol geometry and readable work,17,"1. Records, tests and reconstruction / 1.6 Common calibrations and the geometry of a record"
+IV,2.1,Definition,Transaction dependency,20,2. Which differences can a receiver detect? / 2.1 Which transactions can affect a reader?
+IV,2.2,Proposition,Finite causal cone,20,2. Which differences can a receiver detect? / 2.1 Which transactions can affect a reader?
+IV,2.3,Theorem,Actual influence,21,2. Which differences can a receiver detect? / 2.1 Which transactions can affect a reader?
+IV,2.4,Proposition,Hidden distinctions and delegation,22,2. Which differences can a receiver detect? / 2.2 Hidden distinctions and shared records
+IV,2.5,Proposition,Support floor and finite descent,23,2. Which differences can a receiver detect? / 2.2 Hidden distinctions and shared records
+IV,2.6,Proposition,Record covering,24,2. Which differences can a receiver detect? / 2.2 Hidden distinctions and shared records
+IV,2.7,Theorem,Finite resolution ceiling,24,2. Which differences can a receiver detect? / 2.3 The capacity and cost of a register
+IV,2.8,Theorem,Constant-rank dimension,26,2. Which differences can a receiver detect? / 2.4 State geometry and the cost of a change
+IV,3.1,Theorem,Finite branch-effect closure,29,3. From one outcome to a complete law / 3.1 Closing the effects of a fixed instrument menu
+IV,3.2,Theorem,Finite record-law closure,34,3. From one outcome to a complete law / 3.2 When do two procedures give the same histories?
+IV,3.3,Proposition,Changing the success rate,37,3. From one outcome to a complete law / 3.3 Candidate classes and conditional predictions
+IV,3.4,Theorem,Accumulation of record-law error,37,3. From one outcome to a complete law / 3.4 Error bounds for record laws and native acts
+IV,3.5,Theorem,Supported native stability,39,3. From one outcome to a complete law / 3.4 Error bounds for record laws and native acts
+IV,3.6,Proposition,Covariance of complete native record laws,41,3. From one outcome to a complete law / 3.5 Relabelling a procedure and distinguishing its outputs
+IV,3.7,Proposition,Finite decision limit,43,3. From one outcome to a complete law / 3.5 Relabelling a procedure and distinguishing its outputs
+IV,4.1,Proposition,Writing and an exact plateau,44,4. Writing and transferring an unknown record
+IV,4.2,Proposition,Native binary recording,44,4. Writing and transferring an unknown record / 4.1 Native writing of a binary record
+IV,4.3,Proposition,Uniform native transfer and recording,46,4. Writing and transferring an unknown record / 4.2 Uniform native recording with a ready flag
+IV,4.4,Theorem,Uniform native reflection writer,48,4. Writing and transferring an unknown record / 4.3 The shortest one-act copy and a reusable work cell
+IV,4.5,Proposition,Shortest exact copy with one binary act,48,4. Writing and transferring an unknown record / 4.3 The shortest one-act copy and a reusable work cell
+IV,4.6,Proposition,Native transfer restores a work cell,50,4. Writing and transferring an unknown record / 4.3 The shortest one-act copy and a reusable work cell
+IV,4.7,Theorem,Exact implementation on finitely many copies,51,4. Writing and transferring an unknown record / 4.4 A fixed apparatus and an unknown preparation
+IV,4.8,Proposition,Approximation from independent preparations,52,4. Writing and transferring an unknown record / 4.5 A finite approximation with explicit resources
+IV,5.1,Theorem,Locality with recomputed slopes,54,"5. Locality, conditioning and frequency / 5.1 Local actions and joint tests"
+IV,5.2,Proposition,Nested agreement and joint distinction,55,"5. Locality, conditioning and frequency / 5.1 Local actions and joint tests"
+IV,5.3,Theorem,Local operations and joint correlations,56,"5. Locality, conditioning and frequency / 5.2 Bell correlations, steering and remote choices"
+IV,5.4,Example,A steering test and a sharp one-copy error,57,"5. Locality, conditioning and frequency / 5.2 Bell correlations, steering and remote choices"
+IV,5.5,Proposition,Marker complementarity,58,"5. Locality, conditioning and frequency / 5.3 Interference, erasure and delayed choice"
+IV,5.6,Proposition,Additive refinement characterisation,59,"5. Locality, conditioning and frequency / 5.4 State weights, refinement and scalar fields"
+IV,5.7,Theorem,Finite frequency criterion,61,"5. Locality, conditioning and frequency / 5.5 When record frequencies concentrate"
+IV,6.1,Proposition,Preservation of future laws,62,6. When registration changes the continuation / 6.1 Can a write preserve a forecast?
+IV,6.2,Theorem,An encoded conditional successor,63,6. When registration changes the continuation / 6.2 What an existing record settles
+IV,6.3,Proposition,"Same native past, different native future",65,6. When registration changes the continuation / 6.3 One recorded past and two native futures
+IV,6.4,Construction,Native return and recorded continuation,67,6. When registration changes the continuation / 6.4 How registration changes a return
+IV,6.5,Construction,Represented memory control separates continuations,67,6. When registration changes the continuation / 6.4 How registration changes a return
+V,1.1,Proposition,Complete positivity of the round trip,5,1. Which readings persist under a response? / 1.1 The round trip and its retained algebra
+V,1.2,Definition,Poisson response,5,1. Which readings persist under a response? / 1.1 The round trip and its retained algebra
+V,1.3,Theorem,Retained modes and convergence,5,1. Which readings persist under a response? / 1.1 The round trip and its retained algebra
+V,1.4,Theorem,Retained and transient relative entropy,6,1. Which readings persist under a response? / 1.1 The round trip and its retained algebra
+V,1.5,Theorem,Retained and transient contrast,8,1. Which readings persist under a response? / 1.2 Which contrasts decay?
+V,1.6,Example,Two reference distinctions,8,1. Which readings persist under a response? / 1.2 Which contrasts decay?
+V,1.7,Theorem,Response schedules and their retained information,9,"1. Which readings persist under a response? / 1.3 One relation, several response schedules"
+V,1.8,Theorem,Prediction envelope and visible rates,11,1. Which readings persist under a response? / 1.4 Future predictions and least-cost reconstruction
+V,1.9,Theorem,Exact reconstruction for a later test,12,1. Which readings persist under a response? / 1.4 Future predictions and least-cost reconstruction
+V,1.10,Theorem,Forecast tracking and response-controlled weights,14,"1. Which readings persist under a response? / 1.5 Binary records, response horizons and mixing"
+V,2.1,Lemma,Conditional Choi criterion,16,2. Admissible rates and visible modes / 2.1 Tracial generators and their order
+V,2.2,Theorem,Tracial generator cone,16,2. Admissible rates and visible modes / 2.1 Tracial generators and their order
+V,2.3,Theorem,Faithful GNS fibre,17,2. Admissible rates and visible modes / 2.2 Faithful references and modular frequencies
+V,2.4,Theorem,Fixed readings and mode widths,19,2. Admissible rates and visible modes / 2.3 Fixed readings and the widths of modes
+V,2.5,Theorem,A scale-free ray comparison,21,2. Admissible rates and visible modes / 2.4 Comparing generators at a common scale
+V,3.1,Definition,Finite transaction,22,3. Implementing and maintaining a response / 3.1 Transactions and retained observables
+V,3.2,Proposition,Parent and marginal accounts,22,3. Implementing and maintaining a response / 3.1 Transactions and retained observables
+V,3.3,Theorem,"Conservation, protection and recovery",22,3. Implementing and maintaining a response / 3.1 Transactions and retained observables
+V,3.4,Theorem,Fixed finite parent obstruction,24,3. Implementing and maintaining a response / 3.2 Finite implementations and intrinsic actions
+V,3.5,Theorem,Finite weak contacts and their limit,24,3. Implementing and maintaining a response / 3.2 Finite implementations and intrinsic actions
+V,3.6,Construction,Native realisation at a specified extent,25,3. Implementing and maintaining a response / 3.2 Finite implementations and intrinsic actions
+V,3.7,Proposition,Repeated fresh native contacts and a terminal record,26,3. Implementing and maintaining a response / 3.3 Repeated contacts and a terminal record
+V,3.8,Definition,A node at an interface,30,3. Implementing and maintaining a response / 3.4 What a node retains and what restoration costs
+V,3.9,Proposition,Maintenance balance,31,3. Implementing and maintaining a response / 3.4 What a node retains and what restoration costs
+V,3.10,Theorem,Restoration reserve,32,3. Implementing and maintaining a response / 3.4 What a node retains and what restoration costs
+V,3.11,Proposition,Finite capacity and lifetime,34,"3. Implementing and maintaining a response / 3.5 Persistence, sharpness and the limits of counting"
+V,3.12,Theorem,Finite product cost,35,"3. Implementing and maintaining a response / 3.5 Persistence, sharpness and the limits of counting"
+V,3.13,Proposition,Four extension regimes,35,"3. Implementing and maintaining a response / 3.5 Persistence, sharpness and the limits of counting"
+V,3.14,Proposition,Positive-statistic window,36,"3. Implementing and maintaining a response / 3.5 Persistence, sharpness and the limits of counting"
+V,3.15,Theorem,Metric on response classes,37,3. Implementing and maintaining a response / 3.6 When two responses identify the same species
+V,4.1,Theorem,Finest correlation partition,38,4. Independent parts and retained identity / 4.1 The finest correlation components
+V,4.2,Theorem,Visibility and robustness of components,39,4. Independent parts and retained identity / 4.2 Visible correlations and perturbations
+V,4.3,Theorem,Finest independent-response partition,41,4. Independent parts and retained identity / 4.3 Independent responses and a shared parameter
+V,4.4,Proposition,Joint state-and-response organisation,42,4. Independent parts and retained identity / 4.3 Independent responses and a shared parameter
+V,4.5,Proposition,Product round trips and composite response,43,4. Independent parts and retained identity / 4.3 Independent responses and a shared parameter
+V,4.6,Proposition,Maximal maintenance algebra and native menu,44,"4. Independent parts and retained identity / 4.4 Maintenance, retained blocks and future motion"
+V,4.7,Proposition,Adaptive maintenance and growing records,44,"4. Independent parts and retained identity / 4.4 Maintenance, retained blocks and future motion"
+V,4.8,Example,Equal current record laws and unequal successors,45,"4. Independent parts and retained identity / 4.4 Maintenance, retained blocks and future motion"
+V,4.9,Proposition,Retained-state covariance obstruction,46,"4. Independent parts and retained identity / 4.4 Maintenance, retained blocks and future motion"
+V,5.1,Theorem,Exact leakage and faithful-support protection,47,"5. Protection, escape and stable sectors / 5.1 Escape in a single native segment"
+V,5.2,Theorem,Crossing-block bound,48,"5. Protection, escape and stable sectors / 5.1 Escape in a single native segment"
+V,5.3,Theorem,Finite test and first escape order,49,"5. Protection, escape and stable sectors / 5.2 Delayed escape and protection over histories"
+V,5.4,Theorem,Word protection,50,"5. Protection, escape and stable sectors / 5.2 Delayed escape and protection over histories"
+V,5.5,Proposition,Retention along a recomputed native word,51,"5. Protection, escape and stable sectors / 5.2 Delayed escape and protection over histories"
+V,5.6,Construction,Balanced native MASA transfer,52,"5. Protection, escape and stable sectors / 5.3 Formation and release by native acts"
+V,5.7,Corollary,Rank criterion and unrestricted escape range,54,"5. Protection, escape and stable sectors / 5.3 Formation and release by native acts"
+V,5.8,Theorem,Stable sectors of binary encounters,55,"5. Protection, escape and stable sectors / 5.4 Stable sectors for a family of encounters"
+V,5.9,Theorem,A finite sector selector,56,"5. Protection, escape and stable sectors / 5.5 Selecting a sector by output cost"
+V,5.10,Theorem,Exact four-coefficient region,57,"5. Protection, escape and stable sectors / 5.5 Selecting a sector by output cost"
+V,5.11,Theorem,"Equal frame response, different selection",59,"5. Protection, escape and stable sectors / 5.6 Which inputs can population histories identify?"
+V,5.12,Proposition,Two separate coherence requirements,61,"5. Protection, escape and stable sectors / 5.6 Which inputs can population histories identify?"
+V,5.13,Theorem,Directions that defeat selection,62,"5. Protection, escape and stable sectors / 5.6 Which inputs can population histories identify?"
+V,6.1,Theorem,Extent to a target class,64,6. How far must an organisation move? / 6.1 Exact extent for a change of support
+V,6.2,Theorem,Exact support-probability extent,65,6. How far must an organisation move? / 6.1 Exact extent for a change of support
+V,6.3,Theorem,Bipartite factorisation extent,66,6. How far must an organisation move? / 6.2 Factorisation and formation across a fixed cut
+V,6.4,Theorem,Sharp extent for correlation formation,67,6. How far must an organisation move? / 6.2 Factorisation and formation across a fixed cut
+V,7.1,Theorem,Spectral criterion for internal decorrelation,70,7. What must the environment carry? / 7.1 The internal budget and the spectral obstruction
+V,7.2,Proposition,A residual correlation floor from a qubit-pair spectrum,71,7. What must the environment carry? / 7.1 The internal budget and the spectral obstruction
+V,7.3,Theorem,Exact local-erasure account and capacity bound,72,7. What must the environment carry? / 7.2 Local erasure and the retained environment
+V,7.4,Theorem,Marginal-preserving decorrelation resources,73,7. What must the environment carry? / 7.3 Preserving both marginals at minimum extent
+V,7.5,Lemma,Closest prescribed-marginal purification,75,7. What must the environment carry? / 7.3 Preserving both marginals at minimum extent
+V,7.6,Theorem,Marginal-preserving decorrelation extent,76,7. What must the environment carry? / 7.3 Preserving both marginals at minimum extent
+V,7.7,Proposition,Formation reserve,78,7. What must the environment carry? / 7.4 Formation reserves and changes of resolution
+V,8.1,Theorem,History-fibre sector certificate,80,8. A recorded exit and a return / 8.1 When does a record certify protection?
+V,8.2,Construction,Representative retention with native escape,82,8. A recorded exit and a return / 8.1 When does a record certify protection?
+V,8.3,Proposition,Single-copy sector discrimination,82,8. A recorded exit and a return / 8.2 A correlation pattern and its readable label
+V,8.4,Proposition,Finite first-exit instrument,84,8. A recorded exit and a return / 8.3 First exit under a recording protocol
+V,8.5,Proposition,Repeated survival tests,85,8. A recorded exit and a return / 8.4 Frequent checks under two different motions
+V,8.6,Proposition,Repeated survival under a sector selector,85,8. A recorded exit and a return / 8.4 Frequent checks under two different motions
+V,9.1,Theorem,Summable finite comparison defects,87,9. Persistence under enlargement / 9.1 When do local predictions converge?
+V,9.2,Proposition,Compatible states without local norm stabilisation,89,9. Persistence under enlargement / 9.2 Compatible states with incompatible dynamics
+V,9.3,Proposition,Closed-trace control requires a separate bound,90,9. Persistence under enlargement / 9.3 Closing gaps and limits of approximation
+VI,1.1,Proposition,Synchronisation underdetermination,5,1. Ordering and conditioning a history / 1.1 From transmission to synchronisation
+VI,1.2,Theorem,Conditional evolution and invariant records,6,1. Ordering and conditioning a history / 1.2 Conditional histories and access to the clock
+VI,1.3,Proposition,History access,7,1. Ordering and conditioning a history / 1.2 Conditional histories and access to the clock
+VI,1.4,Proposition,Present-state history ambiguity,7,1. Ordering and conditioning a history / 1.3 The present record and its preparation
+VI,1.5,Definition,Finite intrinsic counter,8,1. Ordering and conditioning a history / 1.4 Cyclic counters and perfect registration
+VI,1.6,Theorem,Counter and registration criteria,8,1. Ordering and conditioning a history / 1.4 Cyclic counters and perfect registration
+VI,1.7,Theorem,Finite counter error,11,1. Ordering and conditioning a history / 1.5 How legible is a long clock?
+VI,2.1,Theorem,Sharp conditional ranges with retained records,12,2. What a clock can predict / 2.1 Predictions constrained by retained records
+VI,2.2,Theorem,Complete native receiving-law range,14,2. What a clock can predict / 2.2 Which receiving laws can a native writer realise?
+VI,2.3,Theorem,Isolation and repetition do not select a receiving law,19,2. What a clock can predict / 2.3 Repeated encounters and the first recorded bit
+VI,2.4,Theorem,Continuation from the first probability,20,2. What a clock can predict / 2.3 Repeated encounters and the first recorded bit
+VI,2.5,Proposition,Conditional commonality,21,2. What a clock can predict / 2.4 Agreement and ambiguity with a common clock
+VI,2.6,Theorem,Matched native clock records with different conditional laws,22,2. What a clock can predict / 2.4 Agreement and ambiguity with a common clock
+VI,2.7,Proposition,Sharp conditional comparison,25,2. What a clock can predict / 2.5 Conditional error on the admitted support
+VI,3.1,Theorem,Positive completion and common conditional queries,26,"3. Recording, recovery and renewal / 3.1 When do present correlations determine a prediction?"
+VI,3.2,Construction,Common receiver conditions with an unresolved source,28,"3. Recording, recovery and renewal / 3.2 An interface determined by the receiver"
+VI,3.3,Construction,"Funded wait, record and recovery cycle",29,"3. Recording, recovery and renewal / 3.3 Recording and recovery with a retained history"
+VI,3.4,Theorem,Finite history capacity,32,"3. Recording, recovery and renewal / 3.4 Decoding capacity and renewal of ready records"
+VI,3.5,Proposition,Pure reset and the complete rest register,33,"3. Recording, recovery and renewal / 3.4 Decoding capacity and renewal of ready records"
+VI,3.6,Proposition,No new exact plateau under one finite native family,33,"3. Recording, recovery and renewal / 3.5 An internal controller and its retention windows"
+VI,3.7,Construction,Native execution of a supplied finite programme,34,"3. Recording, recovery and renewal / 3.5 An internal controller and its retention windows"
+VI,4.1,Theorem,Delayed receipt and return,36,4. Delayed delivery and the return law / 4.1 A common receiving law for delayed delivery
+VI,4.2,Proposition,Recomputed local realisation,38,4. Delayed delivery and the return law / 4.2 Building the links from local interactions
+VI,4.3,Theorem,Which links act at the bound,39,4. Delayed delivery and the return law / 4.3 Which links carry the fastest transfer?
+VI,4.4,Theorem,Accumulation of intermediate records,40,4. Delayed delivery and the return law / 4.4 What intermediate records select
+VI,5.1,Proposition,Reflection at a complete real state,42,5. Where will a received distinction go next? / 5.1 Exact receipt and the direction of motion
+VI,5.2,Construction,A perfect local record with opposite onward currents,42,5. Where will a received distinction go next? / 5.1 Exact receipt and the direction of motion
+VI,5.3,Theorem,Information sufficient for every later occupation probability,45,5. Where will a received distinction go next? / 5.2 What an internal reading determines after receipt
+VI,5.4,Theorem,Calibration without a measured writing angle,48,5. Where will a received distinction go next? / 5.3 Calibration by a stationary label
+VI,5.5,Theorem,Prediction from overlapping clock reports,49,5. Where will a received distinction go next? / 5.4 Testing the phase resolution of a clock
+VI,5.6,Theorem,A sharp phase test and a later forecast,50,5. Where will a received distinction go next? / 5.4 Testing the phase resolution of a clock
+VI,5.7,Proposition,A readable completion flag,51,5. Where will a received distinction go next? / 5.5 Registration without a prescribed writing duration
+VI,6.1,Proposition,Two independent local decisions,53,6. Recognising and testing a handover / 6.1 Recognising a handover without counting contacts
+VI,6.2,Theorem,Fixed and adaptive tests for the binary future,59,6. Recognising and testing a handover / 6.3 How many readings identify a future or a return?
+VII,1.1,Theorem,Coincidence and the exclusion floor,5,"1. Exclusion, cost and the complete fold / 1.1 What exclusion implies for a matched cut"
+VII,1.2,Theorem,Inward holding and external capacity,5,"1. Exclusion, cost and the complete fold / 1.1 What exclusion implies for a matched cut"
+VII,1.3,Theorem,Coherent exclusion and complete folds,6,"1. Exclusion, cost and the complete fold / 1.1 What exclusion implies for a matched cut"
+VII,1.4,Proposition,Complete-fold readings and stationarity,6,"1. Exclusion, cost and the complete fold / 1.2 Complete folds, basis words and amplitudes"
+VII,1.5,Proposition,Support counts and finite accounts,7,"1. Exclusion, cost and the complete fold / 1.2 Complete folds, basis words and amplitudes"
+VII,1.6,Theorem,Finite complete pair certificate,8,"1. Exclusion, cost and the complete fold / 1.3 Finite coincidence tests and their records"
+VII,1.7,Proposition,Many-constituent exclusion certificate,11,"1. Exclusion, cost and the complete fold / 1.4 Defect bounds and the correlation floor"
+VII,1.8,Proposition,Sharp many-constituent correlation floor,13,"1. Exclusion, cost and the complete fold / 1.4 Defect bounds and the correlation floor"
+VII,1.9,Proposition,Resolved signatures of a complete fold,14,"1. Exclusion, cost and the complete fold / 1.5 Occupation signatures on part of a fold"
+VII,2.1,Theorem,Native stationarity within a finite algebra,16,"2. Protection, opening and constituent export / 2.1 When native acts leave a pure state fixed"
+VII,2.2,Corollary,Complete-fold consequence,17,"2. Protection, opening and constituent export / 2.1 When native acts leave a pure state fixed"
+VII,2.3,Theorem,Block release and full factorisation of a complete fold,18,"2. Protection, opening and constituent export / 2.2 Releasing a fold across one cut or all cuts"
+VII,2.4,Proposition,A constituent exchange across two folds,20,"2. Protection, opening and constituent export / 2.3 Opening a fold by exchanging one constituent"
+VII,2.5,Proposition,Core readings,21,"2. Protection, opening and constituent export / 2.4 What a protected core can reveal"
+VII,2.6,Construction,Core-sensitive records and native constituent export,23,"2. Protection, opening and constituent export / 2.5 Recording and exporting a constituent"
+VII,3.1,Proposition,Finite occupation register,27,"3. Occupation, exterior readings and signed labels / 3.1 Occupation registers and collective ladders"
+VII,3.2,Proposition,Occupation bridges,27,"3. Occupation, exterior readings and signed labels / 3.1 Occupation registers and collective ladders"
+VII,3.3,Proposition,Finite collective ladder,28,"3. Occupation, exterior readings and signed labels / 3.1 Occupation registers and collective ladders"
+VII,3.4,Construction,Fold with a spectral shell,29,"3. Occupation, exterior readings and signed labels / 3.2 Exclusion, correlation and a readable shell"
+VII,3.5,Proposition,Parity and neutral elevation,30,"3. Occupation, exterior readings and signed labels / 3.3 Signed readings and neutral elevation"
+VII,4.1,Proposition,Selection by retained readings,36,4. Stable particle types for a specified interaction family / 4.1 What an encounter can preserve or change
+VII,4.2,Construction,Correlated pair transfer,36,4. Stable particle types for a specified interaction family / 4.2 Transferring a source into a pair
+VII,4.3,Theorem,Conserved additive readings,37,4. Stable particle types for a specified interaction family / 4.3 Deriving signed readings from the allowed transitions
+VII,4.4,Theorem,Elementary sectors and additive types,39,4. Stable particle types for a specified interaction family / 4.4 Stable sectors and the choice of conversions
+VII,5.1,Construction,Protection and conserved balances do not select a shell continuation,41,"5. Conversion, binding and reassembly / 5.1 A protected core with two shell continuations"
+VII,5.2,Proposition,Complete phase range and support certificate,42,"5. Conversion, binding and reassembly / 5.2 Phase readings and the need for a support test"
+VII,5.3,Construction,Equal output counts with different binding,43,"5. Conversion, binding and reassembly / 5.3 Binding and reassembly at equal output counts"
+VII,5.4,Proposition,Reassembly and loss of phase information,44,"5. Conversion, binding and reassembly / 5.3 Binding and reassembly at equal output counts"
+VII,5.5,Proposition,Transport of a binary distinction in a conversion,45,"5. Conversion, binding and reassembly / 5.4 When does symmetry require a third output?"
+VII,6.1,Theorem,Phase-independent complete record law,47,"6. Emission, return and survival / 6.1 A common record law for different phases"
+VII,6.2,Theorem,Recorded first exit under fixed native shell extents,48,"6. Emission, return and survival / 6.2 First exit at fixed shell extent"
+VII,6.3,Theorem,Survival and censored mean at fixed shell extent,50,"6. Emission, return and survival / 6.2 First exit at fixed shell extent"
+VII,6.4,Proposition,Constant hazard and accumulated shell extent,51,"6. Emission, return and survival / 6.3 Constant hazard and accumulated extent"
+VII,6.5,Theorem,Survival with fresh receivers,52,"6. Emission, return and survival / 6.4 Fresh receivers and the comparison of survival laws"
+VII,7.1,Theorem,Two neutral carriers and a blocked intermediate,56,7. Which neutral carrier can act? / 7.1 When a blocked intermediate splits a sector
+VIII,1.1,Theorem,Exchange with unresolved interiors,5,1. One exchange with unresolved interiors / 1.1 What the boundaries retain
+VIII,1.2,Proposition,A complete record for uninterrupted exchange,6,1. One exchange with unresolved interiors / 1.2 Recovering the exchange rate from one mark
+VIII,1.3,Proposition,Keeping or replacing an interior,7,1. One exchange with unresolved interiors / 1.3 Keeping or replacing the interiors
+VIII,2.1,Proposition,"Body, source and reader balance",9,"2. Work, common approach and signed transfer / 2.1 Work, balance and the choice of a reading"
+VIII,2.2,Theorem,Common approach and signed transfer,11,"2. Work, common approach and signed transfer / 2.2 Common approach and signed transfer"
+VIII,2.3,Proposition,Radial cost response,13,"2. Work, common approach and signed transfer / 2.3 Radial cost and the comparison of slopes"
+VIII,2.4,Proposition,Finite slope cocycle,13,"2. Work, common approach and signed transfer / 2.3 Radial cost and the comparison of slopes"
+VIII,2.5,Proposition,Symmetry components,14,"2. Work, common approach and signed transfer / 2.4 Conjugation and exchange symmetries"
+VIII,2.6,Proposition,Two curvature comparisons,15,"2. Work, common approach and signed transfer / 2.5 Curvature, signed cost and a neutral forecast"
+VIII,2.7,Proposition,A signed cost change and a neutral forecast,16,"2. Work, common approach and signed transfer / 2.5 Curvature, signed cost and a neutral forecast"
+VIII,3.1,Theorem,A common scalar motion,18,3. Scalar response and its inverse / 3.1 Scalar motion under exchange
+VIII,3.2,Theorem,Scalar coupling and its error,19,3. Scalar response and its inverse / 3.2 Strength and error of the quadratic approximation
+VIII,3.3,Proposition,Exact change of sign,20,3. Scalar response and its inverse / 3.3 Where the deviation changes sign
+VIII,3.4,Construction,A shared reader for different sectors,21,3. Scalar response and its inverse / 3.4 What can a scalar response identify?
+VIII,3.5,Theorem,Information in a scalar response curve,22,3. Scalar response and its inverse / 3.4 What can a scalar response identify?
+VIII,4.1,Theorem,Receiver-inclusive census audit,23,4. What the separate inventories miss / 4.1 Hidden correlations and the size of a type class
+VIII,4.2,Proposition,Sharp-type and mixed-total accounts,24,4. What the separate inventories miss / 4.1 Hidden correlations and the size of a type class
+VIII,4.3,Theorem,Protected patterns and the exchange reading,24,4. What the separate inventories miss / 4.2 Protected patterns and shell response
+VIII,4.4,Construction,Equal inventories and different neutral rates,26,4. What the separate inventories miss / 4.3 Different rates at equal inventories
+VIII,5.1,Theorem,Uniform native common-source response,29,"5. One source, two receivers and a clock / 5.1 Two receivers coupled to one source"
+VIII,5.2,Proposition,Source information and scalar insufficiency,30,"5. One source, two receivers and a clock / 5.1 Two receivers coupled to one source"
+VIII,5.3,Proposition,Associative finite matching,31,"5. One source, two receivers and a clock / 5.2 Matching and preparing the boundary states"
+VIII,5.4,Proposition,Native preparation of matched source labels,32,"5. One source, two receivers and a clock / 5.2 Matching and preparing the boundary states"
+VIII,5.5,Proposition,Complete clock-inclusive law,33,"5. One source, two receivers and a clock / 5.3 Where the clock couples"
+VIII,5.6,Proposition,Clock selection can change the response relation,33,"5. One source, two receivers and a clock / 5.3 Where the clock couples"
+VIII,5.7,Theorem,Admission of a source-coupled table,34,"5. One source, two receivers and a clock / 5.4 Which tables admit a source clock?"
+VIII,5.8,Theorem,Exact separation and its limit,35,"5. One source, two receivers and a clock / 5.4 Which tables admit a source clock?"
+VIII,5.9,Proposition,Calibrated separation at zero bias,36,"5. One source, two receivers and a clock / 5.5 A calibrated separation and a paired test"
+VIII,6.1,Proposition,Clock response to relative alignment,39,"6. Alignment, relative rates and the gravity comparison / 6.1 Clock alignment and the quadratic response"

@@ -1,0 +1,82 @@
+{
+  "I": {
+    "title": "What Present Relations Determine",
+    "subtitle": "Hidden Histories, Recoverability, and Prediction",
+    "version": "1.0.0",
+    "slug": "what-present-relations-determine",
+    "publication_doi": "10.5281/zenodo.25184162",
+    "software_doi": "10.5281/zenodo.25184290",
+    "sha256": "3cd0fe931b964d8854eb8045e7ad32daccfc2b14ee61e40a3ed4e210c39a152e",
+    "pdf_sha256": "759020f776b455254f297bfa2e02014e5a7cefa395068ac33e22242873eb9a65"
+  },
+  "II": {
+    "title": "Distinctions in Relation",
+    "subtitle": "Reference Cost, Correlations, and Intrinsic Flows in Finite-Dimensional Operator Algebras",
+    "version": "1.0.0",
+    "slug": "distinctions-in-relation",
+    "publication_doi": "10.5281/zenodo.25186545",
+    "software_doi": "10.5281/zenodo.25186574",
+    "sha256": "cb1ab6361b0c1c567f4b9c551f8acf968c92eb693bcf626cb6c784b1b41110e4",
+    "pdf_sha256": "eee88bf3276e80cb952bed4192d415f52761f5c5193dc9b9bcb213555c0924d1"
+  },
+  "III": {
+    "title": "Native Dynamics and Reachability",
+    "subtitle": "From a specified act to the limits of selection",
+    "version": "1.0.0",
+    "slug": "native-dynamics-and-reachability",
+    "publication_doi": "10.5281/zenodo.25219003",
+    "software_doi": "10.5281/zenodo.25219010",
+    "sha256": "bd8ca741e6b67cff4a705c23d26952c8e9e89fcb8002e46f024bb1f65e5f94c0",
+    "pdf_sha256": "e2c8daa41ebbd8665f218e204751d2169f1e40798d6db36d5aa0a8b3de087ee6"
+  },
+  "IV": {
+    "title": "Records and Prediction",
+    "subtitle": "Accessible tests, complete histories and the act of writing",
+    "version": "1.0.0",
+    "slug": "records-and-prediction",
+    "publication_doi": "10.5281/zenodo.25220276",
+    "software_doi": "10.5281/zenodo.25220280",
+    "sha256": "00d46d598ea5fe29061ef6f1833dffcab2511206b0b7cbdcadb603e3888e56ba",
+    "pdf_sha256": "6098c3f9533d84287f9b5d9e072f681b943c2b75c592eacee57be0f481f728e1"
+  },
+  "V": {
+    "title": "Persistence, Formation and Release",
+    "subtitle": "Retained readings, stable sectors and the cost of separation",
+    "version": "1.0.1",
+    "slug": "persistence-formation-and-release",
+    "publication_doi": "10.5281/zenodo.25312602",
+    "software_doi": "10.5281/zenodo.25312603",
+    "sha256": "7dfc832714b3c3671df46135c83910d58b413c690a4e26af54ed0a59ff0735ac",
+    "pdf_sha256": "8d74e01872e2fa8eaaed5bdb4522924285bd3019e146bab65528a3824cc11cab"
+  },
+  "VI": {
+    "title": "Clocks and the Transfer of Records",
+    "subtitle": "Conditional histories, delayed delivery and recognition",
+    "version": "1.0.1",
+    "slug": "clocks-and-the-transfer-of-records",
+    "publication_doi": "10.5281/zenodo.25312606",
+    "software_doi": "10.5281/zenodo.25312610",
+    "sha256": "52fa10825be3585b8945e998707b4348239eefeb0d81e34030aa4e9572b83d65",
+    "pdf_sha256": "de7aaef81fa7669f890e3c775423bac0af58467bf664f0fc1e4c833425b6fd77"
+  },
+  "VII": {
+    "title": "The Organisation of Matter",
+    "subtitle": "Exclusion, stable sectors and the records of conversion",
+    "version": "1.0.0",
+    "slug": "the-organisation-of-matter",
+    "publication_doi": "10.5281/zenodo.25242311",
+    "software_doi": "10.5281/zenodo.25242375",
+    "sha256": "9b91b7148b49a8509a819fb918180c1f36adebc642b1cd4801a6e004797e7c71",
+    "pdf_sha256": "794de6eab21eb3906adee48884875190335da5f04e96dbca77861c24755e758d"
+  },
+  "VIII": {
+    "title": "Composite Exchange and Force Readings",
+    "subtitle": "Common motion, signed transfer and unresolved interiors",
+    "version": "1.0.0",
+    "slug": "composite-exchange-and-force-readings",
+    "publication_doi": "10.5281/zenodo.25243817",
+    "software_doi": "10.5281/zenodo.25243844",
+    "sha256": "d6ef9507c1f4368e185395357ffa4ea050c8c3faf455a3a1fb6b102dc00ca80f",
+    "pdf_sha256": "24c7286579274a358c9b97d628b62f64418d4d86b9829707d063d3d7a83cfe9f"
+  }
+}

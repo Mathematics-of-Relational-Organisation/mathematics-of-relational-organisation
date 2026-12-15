@@ -1,0 +1,58 @@
+{
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "modules": 2165,
+  "logical_declarations": 37598,
+  "selected_names": 7798,
+  "book_entries": 417,
+  "manuscript": {
+    "5.opening": {
+      "title": "The same turn in both trials",
+      "theorem": "Organisation.Opening.puzzle",
+      "source": "RelationalOrganisation/Guide/Proofs/OpeningExperiment.lean",
+      "line": 65,
+      "scope": "The spectrum and correlation comparisons use the explicit finite preparations and the stated signs."
+    },
+    "5.1": {
+      "title": "Equality of all future shell readings",
+      "theorem": "Organisation.ChannelClassification.classify",
+      "source": "RelationalOrganisation/Guide/Proofs/ChannelClassification.lean",
+      "line": 14,
+      "scope": "Finite nonempty factors and Hermitian involutions. The shell has both signs. The interior may be constant. Nonnegative extents suffice for recovery."
+    },
+    "5.2": {
+      "title": "Optimal numbers of settings",
+      "theorem": "Organisation.ChannelChoices.fixed_lower",
+      "source": "RelationalOrganisation/Guide/Proofs/ChannelChoices.lean",
+      "line": 39,
+      "scope": "For arbitrary Hermitian involutions with both signs on each factor, a known marginal of rank k and the specified calibrated probes. Counts use exact probabilities on equivalent preparations. The adaptive choice uses only earlier readings."
+    },
+    "5.3": {
+      "title": "Exact replacement",
+      "theorem": "Organisation.ChannelClassification.criterion",
+      "source": "RelationalOrganisation/Guide/Proofs/ChannelClassification.lean",
+      "line": 45,
+      "scope": "Arbitrary bases with both shell signs. The independent replacement matches the interior mean. The information example uses two orthonormal interior directions of positive sign."
+    },
+    "5.sensitivity": {
+      "title": "How visible is a small error?",
+      "theorem": "Organisation.ChannelSensitivity.bounded",
+      "source": "RelationalOrganisation/Guide/Proofs/ChannelSensitivity.lean",
+      "line": 32,
+      "scope": "The bounded experiment allows one common shell channel and one contact with bounded signed duration. Channel implementation cost and statistical uncertainty are excluded."
+    },
+    "5.4": {
+      "title": "The repeat test",
+      "theorem": "Organisation.ChannelClassification.repeat_test",
+      "source": "RelationalOrganisation/Guide/Proofs/ChannelClassification.lean",
+      "line": 73,
+      "scope": "Independent start and complete shell-state comparison. The criterion includes constant interior signs. The plotted example is separate."
+    },
+    "6.forecast": {
+      "title": "Three readings for a fourth",
+      "theorem": "Organisation.ChannelForecast.forecast",
+      "source": "RelationalOrganisation/Guide/Proofs/ChannelForecast.lean",
+      "line": 21,
+      "scope": "Both shell signs are required. Interval survival alone cannot establish joint feasibility. The numerical enclosures use the unrounded centres and the exact square law. The sixteen-dimensional simulation is a separate check."
+    }
+  }
+}

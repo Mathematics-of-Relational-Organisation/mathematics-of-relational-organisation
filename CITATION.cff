@@ -1,0 +1,52 @@
+cff-version: "1.2.0"
+message: "Cite the working paper for the mathematical results and the companion software for the programs and numerical checks. In this companion, Apache 2.0 covers only the original source code. Cite the separately licensed Lean library for formal results."
+type: software
+title: "Mathematics of Relational Organisation — Companion Software"
+authors:
+  - family-names: "Yaman"
+    given-names: "Serdar"
+    orcid: "https://orcid.org/0009-0005-8060-5126"
+repository-code: "https://github.com/Mathematics-of-Relational-Organisation/mathematics-of-relational-organisation"
+license-url: "https://github.com/Mathematics-of-Relational-Organisation/mathematics-of-relational-organisation/blob/v1.0.0/LICENSE"
+abstract: "Python programs reproduce the controlled exchange, reconstruct predictive records and test the forecast from three readings. This companion includes the manuscript, figures, calculated data, reading guide and the original eight-book replay. A proof map links Chapters 5 and 6 to the separate Lean 4 library, DOI 10.5281/zenodo.25309815."
+keywords:
+  - "relational organisation"
+  - "controlled exchange"
+  - "prediction"
+  - "phase retrieval"
+  - "quantum information"
+  - "Python"
+  - "numerical verification"
+  - "Lean 4"
+version: "1.0.0"
+doi: "10.5281/zenodo.25259704"
+date-released: "2026-12-17"
+preferred-citation:
+  type: report
+  notes: "Working paper"
+  title: "Mathematics of Relational Organisation"
+  authors:
+    - family-names: "Yaman"
+      given-names: "Serdar"
+      orcid: "https://orcid.org/0009-0005-8060-5126"
+  edition: "Review edition"
+  year: 2026
+  copyright: "© 2026 Serdar Yaman. All rights reserved."
+  license-url: "https://github.com/Mathematics-of-Relational-Organisation/mathematics-of-relational-organisation/blob/v1.0.0/LICENSE-DOCS"
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25259702"
+  publisher:
+    name: "Zenodo"
+  date-published: "2026-12-17"
+references:
+  - type: software
+    title: "The Mathematics of Relational Organisation — Lean 4 Formalisation"
+    authors:
+      - family-names: "Yaman"
+        given-names: "Serdar"
+        orcid: "https://orcid.org/0009-0005-8060-5126"
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25309815"
+    repository-code: "https://github.com/Mathematics-of-Relational-Organisation/relational-organisation-lean-formalisation"
+    url: "https://github.com/Mathematics-of-Relational-Organisation/relational-organisation-lean-formalisation/tree/v1.0.0"
+    license: "Apache-2.0"

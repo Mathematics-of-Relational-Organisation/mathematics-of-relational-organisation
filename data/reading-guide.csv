@@ -1,0 +1,140 @@
+chapter,book,number,kind,source_page,source_result
+1,I,2.3,Theorem,6,Recovery and renewal
+1,VI,5.2,Construction,42,A perfect local record with opposite onward currents
+1,VI,5.3,Theorem,45,Information sufficient for every later occupation probability
+2,II,3.1,Definition,17,"Structured interfaces, Bratteli inclusion graph, rooms, and renderings"
+2,II,6.5,Theorem,45,A single family generates a global flow
+2,III,1.26,Lemma,11,Binary action
+2,III,5.6,Theorem,46,Maximum native activity and its complete directions
+2,III,2.2,Theorem,13,Global continuation through changes of marginal rank
+2,III,4.14,Example,39,Equal cost histories at the same extent
+3,IV,1.5,Theorem,8,Prediction equivalence and least cost
+3,IV,1.9,Theorem,11,Identification of a continuation
+3,IV,6.4,Construction,67,Native return and recorded continuation
+3,IV,4.3,Proposition,46,Uniform native transfer and recording
+3,IV,4.7,Theorem,51,Exact implementation on finitely many copies
+3,IV,4.8,Proposition,52,Approximation from independent preparations
+3,VI,3.3,Construction,29,"Funded wait, record and recovery cycle"
+4,V,5.8,Theorem,55,Stable sectors of binary encounters
+4,VII,2.4,Proposition,20,A constituent exchange across two folds
+4,VII,7.1,Theorem,56,Two neutral carriers and a blocked intermediate
+4,V,3.7,Proposition,26,Repeated fresh native contacts and a terminal record
+4,V,3.4,Theorem,24,Fixed finite parent obstruction
+4,VII,6.2,Theorem,48,Recorded first exit under fixed native shell extents
+4,VII,6.3,Theorem,50,Survival and censored mean at fixed shell extent
+4,VII,6.5,Theorem,52,Survival with fresh receivers
+4,VII,6.4,Proposition,51,Constant hazard and accumulated shell extent
+4,VIII,1.1,Theorem,5,Exchange with unresolved interiors
+4,VIII,1.2,Proposition,6,A complete record for uninterrupted exchange
+5,V,4.8,Example,45,Equal current record laws and unequal successors
+5,VIII,1.3,Proposition,7,Keeping or replacing an interior
+5,III,1.23,Theorem,10,Universal preservation on a cut
+5,I,2.3,Theorem,6,Recovery and renewal
+5,III,2.3,Proposition,15,Stability without a common support
+6,VI,5.6,Theorem,50,A sharp phase test and a later forecast
+6,VI,5.4,Theorem,48,Calibration without a measured writing angle
+6,VI,5.5,Theorem,49,Prediction from overlapping clock reports
+6,VIII,5.7,Theorem,34,Admission of a source-coupled table
+6,VIII,5.6,Proposition,33,Clock selection can change the response relation
+6,VIII,5.8,Theorem,35,Exact separation and its limit
+6,VIII,5.9,Proposition,36,Calibrated separation at zero bias
+7,IV,5.1,Theorem,54,Locality with recomputed slopes
+7,VII,6.5,Theorem,52,Survival with fresh receivers
+7,VIII,1.2,Proposition,6,A complete record for uninterrupted exchange
+7,VIII,4.4,Construction,26,Equal inventories and different neutral rates
+7,IV,4.3,Proposition,46,Uniform native transfer and recording
+7,VIII,5.1,Theorem,29,Uniform native common-source response
+7,VI,4.2,Proposition,38,Recomputed local realisation
+7,I,6.1,Theorem,18,Necessary and sufficient exchange
+7,III,4.10,Theorem,29,Identification of pair exchange on a specified cut
+7,VII,2.2,Corollary,17,Complete-fold consequence
+7,V,3.7,Proposition,26,Repeated fresh native contacts and a terminal record
+7,VII,6.4,Proposition,51,Constant hazard and accumulated shell extent
+7,III,5.6,Theorem,46,Maximum native activity and its complete directions
+7,IV,4.5,Proposition,48,Shortest exact copy with one binary act
+8,I,3.1,Theorem,10,Classification of the response
+8,I,4.2,Theorem,12,Exact certificate
+8,I,8.2,Theorem,26,Four outcomes at one present
+8,I,8.4,Corollary,29,Prediction of every held form forces recall
+8,I,5.5,Theorem,16,Least linear information
+8,I,6.1,Theorem,18,Necessary and sufficient exchange
+8,I,6.2,Example,19,Reliable comparison without additivity
+9,II,3.2,Proposition,18,"Rooms, trace conversion, and rendering identity"
+9,II,3.3,Theorem,19,Interface cost decomposition and least-cost rendering
+9,II,3.4,Theorem,20,Three-level nested interface chain rule
+9,II,3.5,Example,21,A failure of additivity
+9,II,3.6,Theorem,21,Bratteli criterion for unitary interface-cost monotonicity
+9,II,6.23,Proposition,59,A receiver report can occur outside the list
+9,II,6.24,Corollary,59,Conditional registration and the size of a counter
+9,II,6.25,Proposition,62,Two sharp probability bounds
+9,II,4.3,Corollary,27,Least pair of interfaces preserving the joint readings
+9,II,4.4,Example,28,"Finite discontinuity of $\nu$, $m$, and $J$ at spectral collision"
+9,II,4.6,Theorem,29,Structure of the pairwise transition maps and round-trip operator
+9,II,4.8,Theorem,32,"KMS contraction, multi-block operator monotonicity, and round-trip correlation"
+10,III,5.2,Theorem,41,Full native-orbit reachability
+10,III,5.6,Theorem,46,Maximum native activity and its complete directions
+10,III,5.7,Theorem,49,Native extent infimum and finite-word nonattainment
+10,III,2.2,Theorem,13,Global continuation through changes of marginal rank
+10,III,2.3,Proposition,15,Stability without a common support
+10,III,4.10,Theorem,29,Identification of pair exchange on a specified cut
+10,III,4.3,Theorem,24,No fully covariant tensor cut
+10,III,3.7,Proposition,21,A scalar budget does not determine motion
+10,III,4.14,Example,39,Equal cost histories at the same extent
+10,III,6.1,Theorem,55,Non-entailment of a designated next reading
+10,III,6.6,Proposition,62,State-and-cut selection obstruction
+11,IV,1.10,Theorem,13,Exact prediction error
+11,IV,1.2,Theorem,6,Identification through a boundary
+11,IV,1.3,Proposition,6,Finite measurement account
+11,IV,1.12,Proposition,16,Box uncertainty
+11,IV,3.1,Theorem,29,Finite branch-effect closure
+11,IV,4.3,Proposition,46,Uniform native transfer and recording
+11,IV,4.4,Theorem,48,Uniform native reflection writer
+11,IV,4.5,Proposition,48,Shortest exact copy with one binary act
+11,IV,4.7,Theorem,51,Exact implementation on finitely many copies
+11,IV,4.8,Proposition,52,Approximation from independent preparations
+11,IV,2.5,Proposition,23,Support floor and finite descent
+11,IV,2.2,Proposition,20,Finite causal cone
+11,IV,5.1,Theorem,54,Locality with recomputed slopes
+12,V,1.3,Theorem,5,Retained modes and convergence
+12,V,4.1,Theorem,38,Finest correlation partition
+12,V,5.8,Theorem,55,Stable sectors of binary encounters
+12,V,5.9,Theorem,56,A finite sector selector
+12,V,8.4,Proposition,84,Finite first-exit instrument
+12,V,5.11,Theorem,59,"Equal frame response, different selection"
+12,V,4.3,Theorem,41,Finest independent-response partition
+12,V,4.4,Proposition,42,Joint state-and-response organisation
+12,V,7.4,Theorem,73,Marginal-preserving decorrelation resources
+12,V,7.6,Theorem,76,Marginal-preserving decorrelation extent
+12,V,8.5,Proposition,85,Repeated survival tests
+12,V,8.6,Proposition,85,Repeated survival under a sector selector
+12,V,9.1,Theorem,87,Summable finite comparison defects
+12,V,9.3,Proposition,90,Closed-trace control requires a separate bound
+13,VI,4.1,Theorem,36,Delayed receipt and return
+13,VI,4.2,Proposition,38,Recomputed local realisation
+13,VI,4.3,Theorem,39,Which links act at the bound
+13,VI,4.4,Theorem,40,Accumulation of intermediate records
+13,VI,2.2,Theorem,14,Complete native receiving-law range
+13,VI,5.2,Construction,42,A perfect local record with opposite onward currents
+13,VI,5.3,Theorem,45,Information sufficient for every later occupation probability
+13,VI,6.1,Proposition,53,Two independent local decisions
+13,VI,6.2,Theorem,59,Fixed and adaptive tests for the binary future
+13,VI,3.3,Construction,29,"Funded wait, record and recovery cycle"
+14,VII,1.6,Theorem,8,Finite complete pair certificate
+14,VII,2.1,Theorem,16,Native stationarity within a finite algebra
+14,VII,2.2,Corollary,17,Complete-fold consequence
+14,VII,7.1,Theorem,56,Two neutral carriers and a blocked intermediate
+14,VII,5.3,Construction,43,Equal output counts with different binding
+14,VII,5.4,Proposition,44,Reassembly and loss of phase information
+14,VII,3.3,Proposition,28,Finite collective ladder
+14,VII,6.2,Theorem,48,Recorded first exit under fixed native shell extents
+14,VII,6.5,Theorem,52,Survival with fresh receivers
+15,VIII,4.4,Construction,26,Equal inventories and different neutral rates
+15,VIII,2.2,Theorem,11,Common approach and signed transfer
+15,VIII,2.7,Proposition,16,A signed cost change and a neutral forecast
+15,VIII,3.1,Theorem,18,A common scalar motion
+15,VIII,3.3,Proposition,20,Exact change of sign
+15,VIII,3.5,Theorem,22,Information in a scalar response curve
+15,VIII,6.1,Proposition,39,Clock response to relative alignment
+16,VIII,5.1,Theorem,29,Uniform native common-source response
+16,V,5.11,Theorem,59,"Equal frame response, different selection"
+Proof guide,VIII,1.3,Proposition,7,Keeping or replacing an interior

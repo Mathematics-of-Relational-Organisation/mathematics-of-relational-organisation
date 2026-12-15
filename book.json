@@ -1,0 +1,31 @@
+{
+  "title": "Mathematics of Relational Organisation",
+  "author": "Serdar Yaman",
+  "orcid": "0009-0005-8060-5126",
+  "date": "December 2026",
+  "edition": "Review edition",
+  "publication_type": "working-paper",
+  "version": "1.0.0",
+  "release_date": "2026-12-17",
+  "publication_doi": "10.5281/zenodo.25259702",
+  "software_doi": "10.5281/zenodo.25259704",
+  "software_title": "Mathematics of Relational Organisation — Companion Software",
+  "software_summary": "Python programs reproduce the controlled exchange, reconstruct predictive records and test the forecast from three readings. This companion includes the manuscript, figures, calculated data, reading guide and the original eight-book replay. A proof map links Chapters 5 and 6 to the separate Lean 4 library, DOI 10.5281/zenodo.25309815.",
+  "software_keywords": ["relational organisation", "controlled exchange", "prediction", "phase retrieval", "quantum information", "Python", "numerical verification", "Lean 4"],
+  "slug": "mathematics-of-relational-organisation",
+  "repository": "https://github.com/Mathematics-of-Relational-Organisation/mathematics-of-relational-organisation",
+  "formalisation": {
+    "title": "The Mathematics of Relational Organisation — Lean 4 Formalisation",
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.25309815",
+    "repository": "https://github.com/Mathematics-of-Relational-Organisation/relational-organisation-lean-formalisation",
+    "tag": "v1.0.0",
+    "manifest_sha256": "0d645668e2883baf861d577aa8f9fde7d823a638abc14d90b91622be5b36b5f9"
+  },
+  "parts": [
+    {"title": "What a Record Leaves Open", "chapters": [1, 2, 3, 4, 5, 6]},
+    {"title": "A Guide to the Framework", "chapters": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}
+  ],
+  "summary": "Which features of a finite organisation must a record preserve to predict what will happen after an intervention? A controlled exchange gives an exact answer, a replacement test and a forecast from three readings. An independent reader's guide follows the wider mathematics of histories, motion, recording, persistence, clocks, matter and response.",
+  "keywords": ["relational organisation", "recoverability", "finite operator algebras", "native dynamics", "controlled exchange", "quantum information", "phase retrieval", "records", "prediction"]
+}
